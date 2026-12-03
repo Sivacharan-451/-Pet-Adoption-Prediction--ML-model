@@ -1,103 +1,45 @@
-# Pet Adoption Prediction System
+PawPredict – Pet Adoption Prediction System
 
-## Project Overview
+📌 Project Overview
 
-The Pet Adoption Prediction System is a beginner-friendly Machine Learning project that predicts whether a pet is likely to be adopted based on its characteristics.
+PawPredict is a machine learning project designed to predict the likelihood of pet adoption based on various pet characteristics and adoption-related attributes. The project applies data preprocessing, exploratory data analysis, feature engineering, and machine learning algorithms to identify adoption patterns and generate predictions.
 
-The project uses Python, Pandas, Scikit-learn and Streamlit.
+🎯 Project Objectives
 
-## Features
+Analyze pet adoption-related datasets.
 
-- Pet adoption prediction
-- Dog and Cat selection
-- Age, size and health inputs
-- Vaccination status
-- Adoption fee and shelter duration
-- Machine Learning model prediction
-- Interactive Streamlit web interface
+Identify factors influencing pet adoption.
 
-## Technologies Used
+Understand relationships between pet characteristics and adoption outcomes.
 
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Scikit-learn
-- Streamlit
-- Joblib
+Build a predictive machine learning model.
 
-## Project Structure
+Evaluate model performance using appropriate metrics.
 
-```text
-pet-adoption-prediction/
-├── dataset/
-│   └── pet_adoption.csv
-├── model/
-│   └── pet_adoption_model.pkl
-├── analyze.py
-├── train.py
-├── test_model.py
-├── predict.py
-├── app.py
-├── requirements.txt
-└── README.md
-```
+✨ Key Features
 
-## Installation
+Data Preprocessing: Handle missing values, duplicates, and inconsistent data.
 
-Install the required libraries:
+Exploratory Data Analysis: Identify patterns and relationships within the dataset.
 
-```bash
-python -m pip install -r requirements.txt
-```
+Feature Engineering: Prepare relevant features for model training.
 
-## Train the Model
+Model Development: Train machine learning classification algorithms.
 
-```bash
-python train.py
-```
+Model Evaluation: Evaluate predictions using accuracy, precision, recall, F1-score, and confusion matrix.
 
-## Test the Model
+Prediction: Predict pet adoption likelihood using the trained model.
 
-```bash
-python test_model.py
-```
+🛠️ Technologies Used
 
-## Run the Application
+Programming Language: Python
 
-```bash
-python -m streamlit run app.py
-```
+Data Processing: Pandas, NumPy
 
-Open the application at:
+Data Visualization: Matplotlib, Seaborn
 
-```text
-http://localhost:8501
-```
+Machine Learning: Scikit-learn
 
-## Machine Learning Algorithm
+Development Environment: Jupyter Notebook, VS Code
 
-The project uses a Random Forest Classifier.
-
-Categorical features are converted using One-Hot Encoding, and the preprocessing steps are combined with the model using a Scikit-learn Pipeline.
-
-## Dataset
-
-The dataset contains pet-related features such as:
-
-- Animal type
-- Age
-- Size
-- Health condition
-- Vaccination status
-- Adoption fee
-- Days in shelter
-- Adoption outcome
-
-## Disclaimer
-
-This project uses a small synthetic dataset created for educational purposes. The model's predictions are not reliable real-world adoption forecasts.
-
-## Author
-
-Created as a beginner Machine Learning project.
+Version Control: Git, GitHub
